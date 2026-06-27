@@ -41,5 +41,3 @@ Table:
 - Email Verification
 - GUI using Java Swing or JavaFX
 
-## Author
-Sathvik Bhairav
